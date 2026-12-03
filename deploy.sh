@@ -12,13 +12,15 @@ mkdir -p ~/site-build/public
 cp -r ~/apps/"$APP"/* ~/site-build/public/
 cp -r ~/apps/assets ~/site-build/public/assets
 sed -i 's#\.\./assets/#assets/#' ~/site-build/public/*.html
+# Browsers re-check every file (cheap with ETags), so updates show up right away.
+HDR='"headers":[{"source":"**","headers":[{"key":"Cache-Control","value":"no-cache"}]}]'
 cd ~/site-build
 
 if [ -n "$SITE" ]; then
   firebase hosting:sites:create "$SITE" --project "$PROJECT" --non-interactive || echo "(site may already exist, continuing)"
-  echo "{\"hosting\":{\"site\":\"$SITE\",\"public\":\"public\",\"cleanUrls\":true}}" > firebase.json
+  echo "{\"hosting\":{\"site\":\"$SITE\",\"public\":\"public\",\"cleanUrls\":true,$HDR}}" > firebase.json
 else
-  echo '{"hosting":{"public":"public","cleanUrls":true}}' > firebase.json
+  echo "{\"hosting\":{\"public\":\"public\",\"cleanUrls\":true,$HDR}}" > firebase.json
 fi
 
 firebase deploy --only hosting --project "$PROJECT" --non-interactive

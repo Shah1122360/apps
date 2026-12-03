@@ -5,6 +5,8 @@ Each app folder also keeps its own privacy.html, terms.html and img/ (icon.png, 
 """
 import json
 import html
+import hashlib
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -161,12 +163,30 @@ def page(key, a):
 """
 
 
+def asset_version():
+    h = hashlib.sha1()
+    for f in ("style.css", "site.js"):
+        h.update((ROOT / "assets" / f).read_bytes())
+    return h.hexdigest()[:8]
+
+
+def versioned(text, v):
+    # Point pages at ../assets/style.css?v=<hash> so browsers load new styles after every change.
+    return re.sub(r"\.\./assets/(style\.css|site\.js)(\?v=\w+)?",
+                  lambda m: f"../assets/{m.group(1)}?v={v}", text)
+
+
 def main():
+    v = asset_version()
     apps = json.loads((ROOT / "apps.json").read_text(encoding="utf-8"))
     for key, a in apps.items():
         out = ROOT / key / "index.html"
-        out.write_text(page(key, a), encoding="utf-8", newline="\n")
-        print("built", out.relative_to(ROOT))
+        out.write_text(versioned(page(key, a), v), encoding="utf-8", newline="\n")
+        for legal in ("privacy.html", "terms.html"):
+            f = ROOT / key / legal
+            if f.exists():
+                f.write_text(versioned(f.read_text(encoding="utf-8"), v), encoding="utf-8", newline="\n")
+        print("built", out.relative_to(ROOT), "assets v=" + v)
 
 
 if __name__ == "__main__":
