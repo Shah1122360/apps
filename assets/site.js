@@ -46,6 +46,17 @@
     start();
   }
 
+  // Live Play Store numbers (updated daily by a GitHub job into stats.json).
+  var app = document.body.dataset.app, src = document.body.dataset.stats;
+  if (app && src && window.fetch) {
+    fetch(src, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (all) {
+      var st = all && all[app]; if (!st) return;
+      document.querySelectorAll('[data-stat]').forEach(function (el) {
+        var v = st[el.dataset.stat]; if (v) el.textContent = v;
+      });
+    }).catch(function () {});
+  }
+
   // Auto-scrolling rows: duplicate their items so the loop is seamless.
   document.querySelectorAll('.review-row .track, .quote-strip .track, .strip .track').forEach(function (t) {
     t.innerHTML += t.innerHTML;

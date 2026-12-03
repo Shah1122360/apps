@@ -12,11 +12,11 @@
     "downloads": "100K+",
     "stats": [
       [
-        "4.6 ★",
+        "{rating} ★",
         "Play Store rating"
       ],
       [
-        "100K+",
+        "{downloads}",
         "Downloads"
       ],
       [
@@ -26,8 +26,8 @@
     ],
     "chip1": [
       "⭐",
-      "4.6 rating",
-      "616 reviews"
+      "{rating} rating",
+      "{reviews} reviews"
     ],
     "chip2": [
       "🎵",
@@ -221,7 +221,7 @@
         "HD backgrounds"
       ],
       [
-        "10K+",
+        "{downloads}",
         "Downloads"
       ]
     ],
@@ -405,11 +405,11 @@
     "downloads": "5K+",
     "stats": [
       [
-        "5.0 ★",
+        "{rating} ★",
         "Play Store rating"
       ],
       [
-        "5K+",
+        "{downloads}",
         "Downloads"
       ],
       [
@@ -419,8 +419,8 @@
     ],
     "chip1": [
       "⭐",
-      "5.0 rating",
-      "40 reviews"
+      "{rating} rating",
+      "{reviews} reviews"
     ],
     "chip2": [
       "🔒",

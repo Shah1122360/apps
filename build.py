@@ -13,6 +13,15 @@ ROOT = Path(__file__).parent
 PLAY_ICON = ('<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1Z'
              'm11.3 11.3 2.4 2.4-11 6.3 8.6-8.7Zm3.6-4.2 2.6 1.5c.9.5.9 1.8 0 2.3l-2.6 1.5-2.6-2.6 2.6-2.7ZM6.3 2.2l11 6.3-2.4 2.4-8.6-8.7Z"/></svg>')
 E = html.escape
+STATS_URL = "https://raw.githubusercontent.com/Shah1122360/apps/main/stats.json"
+
+
+def S(text, a):
+    """Escape text and turn {downloads}/{rating}/{reviews} into live-updating spans."""
+    out = E(text)
+    for k in ("downloads", "rating", "reviews"):
+        out = out.replace("{" + k + "}", f'<span data-stat="{k}">{E(a.get(k) or "")}</span>')
+    return out
 
 
 def play_btn(url, cls="btn"):
@@ -32,7 +41,7 @@ def page(key, a):
     feats = "".join(
         f'<div class="card reveal" data-delay="{(i % 4) * 80}"><div class="emoji">{ic}</div><h3>{E(t)}</h3><p>{E(d)}</p></div>'
         for i, (ic, t, d) in enumerate(a["features"]))
-    stats = "".join(f'<div class="stat"><b>{E(v)}</b><span>{E(l)}</span></div>' for v, l in a["stats"])
+    stats = "".join(f'<div class="stat"><b>{S(v, a)}</b><span>{E(l)}</span></div>' for v, l in a["stats"])
     strip = "".join(f"<span>{E(s)}</span>" for s in a["strip"])
     about = "".join(f"<p>{E(p)}</p>" for p in a["about"])
     chips = "".join(
@@ -54,8 +63,8 @@ def page(key, a):
     quotes = "".join(f"<span><b>★★★★★</b>\"{E(t if len(t) < 70 else t[:67].rsplit(' ', 1)[0] + '…')}\" <i>– {E(n)}</i></span>"
                      for n, t in five)
     if a["rating"]:
-        score = (f'<div class="score reveal"><div class="big">{a["rating"]}</div><div><div class="stars">★★★★★</div>'
-                 f'<div style="color:var(--text2)">{a["reviews"]} reviews on Google Play</div></div></div>')
+        score = (f'<div class="score reveal"><div class="big">{S("{rating}", a)}</div><div><div class="stars">★★★★★</div>'
+                 f'<div style="color:var(--text2)">{S("{reviews}", a)} reviews on Google Play</div></div></div>')
     else:
         score = ""
     rows = f'<div class="review-row"><div class="track">{row1}</div></div>'
@@ -88,7 +97,7 @@ def page(key, a):
 <link rel="stylesheet" href="../assets/style.css">
 <style>:root{{{a['colors']}}}</style>
 </head>
-<body>
+<body data-app="{key}" data-stats="{STATS_URL}">
 
 <header><div class="wrap">
   <a class="brand" href="#"><img src="img/icon.png" alt="">{E(a['short'])}</a>
@@ -107,8 +116,8 @@ def page(key, a):
     </div>
     <div class="device reveal" data-delay="150">
       <div class="phone"><div class="screens">{screens}</div></div>{dots}
-      <div class="chip c1"><span class="ic">{c1[0]}</span><span>{E(c1[1])}<small>{E(c1[2])}</small></span></div>
-      <div class="chip c2"><span class="ic">{c2[0]}</span><span>{E(c2[1])}<small>{E(c2[2])}</small></span></div>
+      <div class="chip c1"><span class="ic">{c1[0]}</span><span>{S(c1[1], a)}<small>{S(c1[2], a)}</small></span></div>
+      <div class="chip c2"><span class="ic">{c2[0]}</span><span>{S(c2[1], a)}<small>{S(c2[2], a)}</small></span></div>
     </div>
   </div>
 </section>
