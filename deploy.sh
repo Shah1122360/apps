@@ -15,10 +15,10 @@ sed -i 's#\.\./assets/#assets/#' ~/site-build/public/*.html
 cd ~/site-build
 
 if [ -n "$SITE" ]; then
-  firebase hosting:sites:create "$SITE" --project "$PROJECT" || echo "(site may already exist, continuing)"
+  firebase hosting:sites:create "$SITE" --project "$PROJECT" --non-interactive || echo "(site may already exist, continuing)"
   echo "{\"hosting\":{\"site\":\"$SITE\",\"public\":\"public\",\"cleanUrls\":true}}" > firebase.json
 else
   echo '{"hosting":{"public":"public","cleanUrls":true}}' > firebase.json
 fi
 
-firebase deploy --only hosting --project "$PROJECT"
+firebase deploy --only hosting --project "$PROJECT" --non-interactive
