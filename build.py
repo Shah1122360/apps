@@ -62,6 +62,14 @@ def page(key, a):
     if row2:
         rows += f'<div class="review-row rev"><div class="track">{row2}</div></div>'
 
+    n_ui = a.get("ui", 0)
+    if n_ui:
+        screens = "".join(f'<img class="{'on' if i == 1 else ''}" src="img/ui{i}.webp" alt="{name} app screen {i}"{'' if i == 1 else ' loading="lazy"'}>'
+                          for i in range(1, n_ui + 1))
+    else:
+        screens = f'<img class="on" src="img/shot1.webp" alt="{name} on a phone">'
+    dots = ('<div class="dots">' + "".join(f'<i class="{"on" if i == 0 else ""}"></i>' for i in range(n_ui)) + "</div>") if n_ui > 1 else ""
+    about_img = "img/ui2.webp" if n_ui >= 2 else ("img/ui1.webp" if n_ui else "img/shot2.webp")
     c1, c2 = a["chip1"], a["chip2"]
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -98,7 +106,7 @@ def page(key, a):
       <div class="stats">{stats}</div>
     </div>
     <div class="device reveal" data-delay="150">
-      <div class="phone"><img src="img/shot1.webp" alt="{name} on a phone"></div>
+      <div class="phone"><div class="screens">{screens}</div></div>{dots}
       <div class="chip c1"><span class="ic">{c1[0]}</span><span>{E(c1[1])}<small>{E(c1[2])}</small></span></div>
       <div class="chip c2"><span class="ic">{c2[0]}</span><span>{E(c2[1])}<small>{E(c2[2])}</small></span></div>
     </div>
@@ -113,7 +121,7 @@ def page(key, a):
 </div></section>
 
 <section id="about"><div class="wrap split">
-  <div class="reveal"><div class="phone"><img src="img/shot2.webp" alt="{name} screenshot" loading="lazy"></div></div>
+  <div class="reveal"><div class="phone"><img src="{about_img}" alt="{name} screenshot" loading="lazy"></div></div>
   <div class="about reveal" data-delay="120">
     <span class="eyebrow grad-text">About the app</span>
     <h2 class="title" style="color:var(--text);margin-bottom:18px">Why people love {E(a['short'])}</h2>

@@ -61,9 +61,15 @@ nav a:not(.btn-sm):hover::after{transform:scaleX(1)}
 /* Phone mockup */
 .device{position:relative;justify-self:center}
 .device::before{content:"";position:absolute;inset:8% -10%;background:var(--grad);filter:blur(70px);opacity:.45;border-radius:50%;z-index:-1}
-.phone{width:300px;aspect-ratio:506/1000;border-radius:44px;padding:11px;background:var(--phone);box-shadow:0 0 0 2px color-mix(in srgb,var(--line) 80%,#fff 10%),0 40px 80px rgba(0,0,0,.45);position:relative}
+.phone{width:300px;aspect-ratio:9/20;border-radius:44px;padding:11px;background:var(--phone);box-shadow:0 0 0 2px color-mix(in srgb,var(--line) 80%,#fff 10%),0 40px 80px rgba(0,0,0,.45);position:relative}
 .phone::after{content:"";position:absolute;top:20px;left:50%;width:84px;height:22px;border-radius:20px;background:#000;transform:translateX(-50%)}
-.phone img{width:100%;height:100%;object-fit:cover;border-radius:34px}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:34px}
+.screens{position:relative;width:100%;height:100%;border-radius:34px;overflow:hidden}
+.screens img{position:absolute;inset:0;opacity:0;transform:scale(1.04);transition:opacity .9s ease,transform 1.2s ease}
+.screens img.on{opacity:1;transform:none}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:22px}
+.dots i{width:8px;height:8px;border-radius:8px;background:var(--line);transition:all .3s;cursor:pointer}
+.dots i.on{width:26px;background:var(--grad)}
 .device .phone{animation:bob 6s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(-2deg)}}
 .chip{position:absolute;display:flex;align-items:center;gap:10px;padding:11px 16px;border-radius:16px;background:color-mix(in srgb,var(--card) 88%,transparent);border:1px solid var(--line);backdrop-filter:blur(10px);font-size:13.5px;font-weight:600;box-shadow:0 14px 30px rgba(0,0,0,.25);white-space:nowrap;animation:bob2 5s ease-in-out infinite}
@@ -120,7 +126,7 @@ section{padding:96px 0}
 .carousel{position:relative}
 .shots{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 6px 30px;scrollbar-width:none}
 .shots::-webkit-scrollbar{display:none}
-.shots .phone{width:230px;flex:none;scroll-snap-align:center;border-radius:36px;padding:8px;transition:transform .3s}
+.shots .phone{aspect-ratio:506/1000;width:230px;flex:none;scroll-snap-align:center;border-radius:36px;padding:8px;transition:transform .3s}
 .shots .phone::after{top:14px;width:60px;height:16px}
 .shots .phone img{border-radius:29px}
 .shots .phone:hover{transform:translateY(-8px)}

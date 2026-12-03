@@ -32,6 +32,20 @@
     });
   }
 
+  // Hero phone: cycle through the app's real screens.
+  var scr = document.querySelector('.device .screens');
+  if (scr) {
+    var imgs = scr.querySelectorAll('img'), dots = document.querySelectorAll('.device .dots i'), cur = 0, timer;
+    var show = function (n) {
+      imgs[cur].classList.remove('on'); if (dots[cur]) dots[cur].classList.remove('on');
+      cur = (n + imgs.length) % imgs.length;
+      imgs[cur].classList.add('on'); if (dots[cur]) dots[cur].classList.add('on');
+    };
+    var start = function () { clearInterval(timer); if (imgs.length > 1) timer = setInterval(function () { show(cur + 1); }, 3200); };
+    dots.forEach(function (d, i) { d.addEventListener('click', function () { show(i); start(); }); });
+    start();
+  }
+
   // Auto-scrolling rows: duplicate their items so the loop is seamless.
   document.querySelectorAll('.review-row .track, .quote-strip .track, .strip .track').forEach(function (t) {
     t.innerHTML += t.innerHTML;
