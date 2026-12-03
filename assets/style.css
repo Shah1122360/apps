@@ -126,9 +126,10 @@ section{padding:96px 0}
 .carousel{position:relative}
 .shots{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 6px 30px;scrollbar-width:none}
 .shots::-webkit-scrollbar{display:none}
-.shots .phone{aspect-ratio:506/1000;width:230px;flex:none;scroll-snap-align:center;border-radius:36px;padding:8px;transition:transform .3s}
-.shots .phone::after{top:14px;width:60px;height:16px}
-.shots .phone img{border-radius:29px}
+/* Store screenshots: frame wraps the whole image, nothing is cropped */
+.shots .phone{aspect-ratio:auto;width:240px;flex:none;scroll-snap-align:center;border-radius:30px;padding:7px;transition:transform .3s}
+.shots .phone::after{display:none}
+.shots .phone img{height:auto;object-fit:contain;border-radius:24px}
 .shots .phone:hover{transform:translateY(-8px)}
 .arrows{display:flex;justify-content:center;gap:12px;margin-top:6px}
 .arrows button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:20px;cursor:pointer;transition:all .2s}
