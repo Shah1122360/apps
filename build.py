@@ -53,7 +53,7 @@ def page(key, a):
         f'<div class="step reveal" data-delay="{i * 100}"><h3>{E(t)}</h3><p>{E(d)}</p></div>'
         for i, (t, d) in enumerate(a["steps"]))
     shots = "".join(
-        f'<div class="phone"><img src="img/shot{i}.webp" alt="{name} screenshot {i}" loading="lazy"></div>'
+        f'<div class="phone"><img src="img/shot{i}.webp" alt="{name} screenshot {i}" width="506" height="900" loading="lazy"></div>'
         for i in range(1, a["shots"] + 1))
     faq = "".join(f"<details class=\"reveal\"><summary>{E(q)}</summary><p>{E(ans)}</p></details>" for q, ans in a["faq"])
 
