@@ -1,5 +1,10 @@
 // Shared page effects: reveal on scroll, card spotlight, screenshot arrows.
 (function () {
+  // Always open at the top (no jump to a remembered spot or an old #section link).
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  var toTop = function () { window.scrollTo(0, 0); };
+  toTop(); window.addEventListener('load', toTop);
   var els = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
