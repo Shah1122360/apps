@@ -24,9 +24,10 @@ def S(text, a):
     return out
 
 
-def play_btn(url, cls="btn"):
-    return (f'<a class="{cls}" href="{url}" target="_blank" rel="noopener">{PLAY_ICON}'
-            '<span class="two"><small>Get it on</small>Google Play</span></a>')
+def play_btn(url):
+    # Google's official, unmodified "Get it on Google Play" badge.
+    return (f'<a class="gp-badge" href="{url}" target="_blank" rel="noopener">'
+            '<img src="../assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250"></a>')
 
 
 def review_card(name, text):
@@ -171,7 +172,7 @@ def page(key, a):
     <div><h4>App</h4><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#reviews">Reviews</a><a href="{url}" target="_blank" rel="noopener">Google Play</a></div>
     <div><h4>Support</h4><a href="mailto:shahkhan7713@gmail.com">shahkhan7713@gmail.com</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>
   </div>
-  <div class="copy">© 2026 TechBee. All rights reserved.</div>
+  <div class="copy">© 2026 TechBee. All rights reserved.<br><small>Google Play and the Google Play logo are trademarks of Google LLC.</small></div>
 </div></footer>
 
 <script src="../assets/site.js"></script>
