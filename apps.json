@@ -1,0 +1,158 @@
+{
+  "uvlight": {
+    "name": "Black Light UV Light Simulator",
+    "short": "UV Light Simulator",
+    "package": "com.codevortex.uvlight.simulation.discolight",
+    "description": "Turn your phone into colorful UV-style glow, flashlight, music disco light, sleep light, night mode and more lighting effects.",
+    "colors": "--accent:#a855f7;--accent2:#6366f1;--bg:#07060d;--bg2:#0d0a18;--card:#141024;--line:#272042;--text:#f4f2ff;--text2:#b3abcf",
+    "h1": "Turn Your Phone Into a <span class=\"grad-text\">Glowing Light Show</span>",
+    "lead": "UV-style glow, flashlight, music disco light, sleep light, night mode and many more colorful lighting effects, all in one easy app.",
+    "rating": "4.6", "reviews": "616", "downloads": "100K+",
+    "stats": [["4.6 ★", "Play Store rating"], ["100K+", "Downloads"], ["10+", "Light modes"]],
+    "chip1": ["⭐", "4.6 rating", "616 reviews"], "chip2": ["🎵", "Music Disco Light", "Reacts to your music"],
+    "strip": ["UV Light", "Flashlight", "Music Disco Light", "Sleep Light", "Night Mode", "Screen Touch", "SOS Light", "Infinity Light", "Party Light", "Strobe Light", "Neon Light"],
+    "features_title": "Every Light Effect You Need",
+    "features_sub": "From party nights to calm bedtimes, pick a mode and let your screen do the rest.",
+    "features": [
+      ["💜", "UV Light Simulator", "Colorful UV-style glow effects with multiple lighting themes and visual modes."],
+      ["🎵", "Music Disco Light", "Lights that react to your music and bring the party to any room."],
+      ["🔦", "Bright Flashlight", "A bright flashlight with simple controls whenever you need extra light."],
+      ["🌙", "Sleep Light", "Soft, calm lighting made for relaxing before bedtime."],
+      ["⚡", "Disco Flash Light", "Music-responsive flashing effects with adjustable speed."],
+      ["🌃", "Night Mode", "Comfortable color filters that are easier on your eyes at night."],
+      ["👆", "Screen Touch", "Touch the screen to paint color effects with custom colors and brightness."],
+      ["🚨", "SOS Light", "Emergency-style flashing light patterns with a single tap."]
+    ],
+    "about": [
+      "Turn your phone into a collection of colorful lighting effects with Black Light UV Light Simulator. Enjoy UV-style glow, Flashlight, Music Disco Light, Sleep Light, Night Mode, Screen Touch, Infinity Light, SOS Light and many more interactive lighting features in one app.",
+      "Whether you're creating a party atmosphere, relaxing before bedtime or exploring vibrant lighting effects, the app offers a modern and fun lighting experience for every occasion."
+    ],
+    "chips": [["🌈 More light effects", ["Party Light", "LED Light", "Strobe Light", "Neon Light", "Color Light", "Flash Effects", "Brightness Control", "Timer Support"]], ["🎉 Perfect for", ["Party lighting", "Music events", "Room ambience", "Relaxing before sleep", "Creative lighting", "Fun & entertainment"]]],
+    "notice": "⚠️ <b>Important:</b> This app shows simulated UV-style lighting effects for entertainment only. A phone screen cannot produce real ultraviolet (UV) light, so it should not be used to detect stains, fluids, fake currency, minerals, hidden cameras or anything else that needs genuine UV light.",
+    "steps": [["Install the app", "Download it free from Google Play in seconds."], ["Pick a light mode", "Choose UV glow, disco, sleep light, SOS and more."], ["Set the mood", "Adjust colors, speed and brightness, then enjoy the show."]],
+    "shots": 7,
+    "faq": [
+      ["Does the app produce real UV light?", "No. A phone screen cannot make real ultraviolet light. The app shows UV-style glow effects for fun and atmosphere only."],
+      ["Does the disco light react to music?", "Yes. Music Disco Light and Disco Flash Light pulse along with the music playing around you."],
+      ["Is the app free?", "Yes, it's free to download and use. It shows ads, and optional in-app purchases are available."],
+      ["Is flashing light safe for everyone?", "Flashing and strobe effects may affect people with photosensitive epilepsy. If that applies to you or anyone nearby, please don't use the flashing modes."]
+    ],
+    "five": [
+      ["Waseem K.", "This app is fun and easy to use, with cool UV light effects and a simple interface."],
+      ["Danish T.", "A fun and easy-to-use app that creates cool UV lighting effects and enhances your experience!"],
+      ["Abril", "One of the best apps. Nice features. Love it. Highly recommend this app."],
+      ["Jones", "Brings the party home! Immersive lights, pulsating beats and an electrifying atmosphere."],
+      ["James", "A fun way to explore UV-style lighting effects and create an interesting visual experience."],
+      ["Zafar", "All in one app. It transforms your phone into a versatile torch with lots of light effects."],
+      ["Imaan", "Cool UV light simulator app, creates fun and creepy black light effects!"],
+      ["Abdul", "Outstanding application. A fantastic and useful app."],
+      ["Umar F.", "A fun and easy-to-use app that creates cool UV lighting effects for an exciting visual experience."],
+      ["Shivin", "A fun app that simulates a UV/black-light effect on your phone screen."]
+    ],
+    "cta": "Light Up Your Room Today"
+  },
+
+  "neonclock": {
+    "name": "Neon Digital Clock Wallpaper",
+    "short": "Neon Clock Wallpaper",
+    "package": "com.neondigitalclock.livewallpaper",
+    "description": "1,800+ live clock wallpapers for your home and lock screen: analog, neon, flip, digital, LED and edge clocks with 1,600+ HD backgrounds.",
+    "colors": "--accent:#22d3ee;--accent2:#ec4899;--bg:#060a14;--bg2:#0a1120;--card:#0f1a2e;--line:#1e2b45;--text:#eef6ff;--text2:#a9b6cf",
+    "h1": "Make Every Second <span class=\"grad-text\">Look Beautiful</span>",
+    "lead": "Turn your home screen and lock screen into a stylish live clock. Pick from 1,800+ analog, neon, flip, digital, LED and edge clocks, plus 1,600+ HD backgrounds.",
+    "rating": "", "reviews": "", "downloads": "10K+",
+    "stats": [["1,800+", "Clock designs"], ["1,600+", "HD backgrounds"], ["10K+", "Downloads"]],
+    "chip1": ["🕰️", "1,800+ clocks", "Analog, neon, flip & more"], "chip2": ["🎄", "Holiday clocks", "New designs every season"],
+    "strip": ["Analog", "Neon", "Flip Clock", "Digital", "LED", "Edge Clock", "Minimal", "Luxury", "Islamic", "Cute", "Emoji", "Halloween", "Christmas", "Valentine"],
+    "features_title": "A Clock for Every Style",
+    "features_sub": "Choose a clock, customize it and set it on your home or lock screen in a few taps.",
+    "features": [
+      ["🕰️", "Analog Clocks", "Classic faces with real moving hands: minimal, luxury gold, roman numerals and gradients."],
+      ["💡", "Neon Clocks", "Glowing neon clock faces with bright colors on dark AMOLED backgrounds."],
+      ["🔢", "Flip & Digital", "Retro flip clock cards and clean digital displays for a modern look."],
+      ["✨", "Edge & LED Clocks", "Futuristic edge clocks and LED styles with glowing numbers."],
+      ["🎉", "Holiday Clocks", "Fresh designs for Christmas, New Year, Halloween, Valentine's Day and more."],
+      ["🎨", "Customize It", "Change color, size and position, and pick any HD background or your own photo."],
+      ["📱", "Home & Lock Screen", "Set your clock on the home screen, the lock screen or both."],
+      ["⏰", "Smart Time Tools", "Alarm clock, countdown timer, stopwatch and relaxing sleep sounds."]
+    ],
+    "about": [
+      "Neon Digital Clock Wallpaper turns your phone into a beautiful live clock. Choose from more than 1,800 clock wallpapers, with over 100 designs in every category, and match them with 1,600+ HD backgrounds.",
+      "New clocks arrive for every season, so your screen always feels fresh. Pick a clock, customize it and apply it in a few taps."
+    ],
+    "chips": [["🌈 Clock categories", ["Analog", "Neon", "Flip", "Digital", "LED", "Edge", "Minimal", "Luxury", "Islamic", "Cute", "Emoji", "Photo"]], ["🎄 Seasonal clocks", ["🎃 Halloween", "🎄 Christmas", "🎆 New Year", "❤️ Valentine", "🎆 4th of July", "🍂 Autumn"]]],
+    "notice": "",
+    "steps": [["Choose a clock", "Browse 1,800+ designs across analog, neon, flip, digital and more."], ["Make it yours", "Change the color, size and position, and pick a background or your own photo."], ["Apply it", "Set it on your home screen, lock screen or both in one tap."]],
+    "shots": 8,
+    "faq": [
+      ["Can I use my own photo as the background?", "Yes. Pick any photo from your gallery, or choose from 1,600+ HD backgrounds."],
+      ["Does it work on the lock screen?", "Yes. You can set the live clock on your home screen, your lock screen or both."],
+      ["Are new clocks added?", "Yes. Trending and holiday clocks are updated regularly, with new designs for Christmas, New Year, Valentine's Day and more."],
+      ["Is the app free?", "Yes, it's free to download. It shows ads, and an optional subscription unlocks extra content."]
+    ],
+    "five": [
+      ["Joe J.", "Outstanding, especially when you use the options to make it your own!!!"],
+      ["Muhammad I.", "A beautifully designed app that combines elegance with functionality, offering diverse clock styles and smooth performance."],
+      ["Salman M.", "Analog clock live wallpaper, I like this app and it works amazingly 💕"],
+      ["Arif K.", "Neon digital clock, best app."],
+      ["Aroosa B.", "Great."],
+      ["Swapan C.", "Best."]
+    ],
+    "cta": "Give Your Screen a New Look Today"
+  },
+
+  "csvreader": {
+    "name": "CSV Reader: XLSX & XLS Viewer",
+    "short": "CSV Reader",
+    "package": "com.csvviewer.fileviewer",
+    "description": "Open CSV, XLSX and XLS files in seconds. View, edit, chart and convert spreadsheets, and scan documents to PDF, all offline on your phone.",
+    "colors": "--accent:#16a34a;--accent2:#0d9488;--bg:#f7fbf8;--bg2:#eef7f1;--card:#ffffff;--line:#d6e9dc;--text:#0f2417;--text2:#4d6657;--phone:#111",
+    "h1": "Open Any Spreadsheet <span class=\"grad-text\">in Seconds</span>",
+    "lead": "View CSV, XLSX and XLS files in a clean table, edit data, create charts, convert formats and scan paper documents to PDF. All in one simple, offline app.",
+    "rating": "5.0", "reviews": "40", "downloads": "5K+",
+    "stats": [["5.0 ★", "Play Store rating"], ["5K+", "Downloads"], ["20+", "File tools"]],
+    "chip1": ["⭐", "5.0 rating", "40 reviews"], "chip2": ["🔒", "100% offline", "Files stay on your phone"],
+    "strip": ["CSV", "XLSX", "XLS", "TSV", "JSON", "PDF", "Word", "PowerPoint", "ZIP", "RAR", "Charts", "Converter", "Scanner"],
+    "features_title": "Everything You Need for Your Files",
+    "features_sub": "Open, edit, analyze and convert spreadsheets without a computer or an Office app.",
+    "features": [
+      ["📗", "XLSX & XLS Viewer", "Open XLSX, XLS, XLSM and XLTX workbooks, switch sheets and see formulas."],
+      ["📂", "CSV Reader", "Open CSV, TSV and JSON in an easy table with auto delimiter detection, search and sorting."],
+      ["✏️", "Create & Edit CSV", "Start from scratch or a template. Edit cells, add rows and columns, and undo."],
+      ["📈", "Charts & Stats", "See column stats and turn your data into bar, line and pie charts."],
+      ["🔄", "Convert Files", "CSV to PDF, Excel, JSON, HTML and TSV, XLSX to CSV, images to PDF, batch convert."],
+      ["📄", "Document Scanner", "Scan paper documents with your camera and save them as clean PDFs."],
+      ["🛠️", "File Tools", "Merge CSV and PDF, zip and unzip, lock private files and check storage."],
+      ["🔒", "Private by Design", "Files are opened and processed on your device. Nothing is uploaded."]
+    ],
+    "about": [
+      "CSV Reader: XLSX & XLS Viewer makes it easy to work with spreadsheets on your phone. Open CSV, XLSX and XLS files in seconds, view them in a clean table, and edit, chart or convert your data whenever you need to.",
+      "Beyond spreadsheets, it also opens Word and PowerPoint documents, PDFs, text files, images and ZIP archives, so it can be the one file app you reach for every day."
+    ],
+    "chips": [["📂 Files it opens", ["CSV", "TSV", "JSON", "XLSX", "XLS", "XLSM", "Word", "PowerPoint", "PDF", "TXT", "Images", "ZIP", "RAR"]], ["⭐ Stay organized", ["Recent files", "Favorites", "File search", "Trash & restore", "Quick sharing", "Light & dark themes"]]],
+    "notice": "Microsoft Word, PowerPoint and Excel are trademarks of Microsoft Corporation. CSV Reader: XLSX &amp; XLS Viewer is not affiliated with, endorsed by or sponsored by Microsoft Corporation.",
+    "steps": [["Open a file", "Pick a CSV, Excel or other file from your phone, or open it from another app."], ["View & edit", "Read it in a clean table, edit cells, sort, search and see charts."], ["Convert & share", "Save as PDF, Excel, JSON and more, then share in a few taps."]],
+    "shots": 8,
+    "faq": [
+      ["Do I need Microsoft Excel installed?", "No. The app opens XLSX, XLS, XLSM and XLTX files on its own, without any Office app."],
+      ["Are my files uploaded anywhere?", "No. Your files are opened and processed on your device. The app does not upload your documents."],
+      ["Can I convert CSV to PDF or Excel?", "Yes. Convert CSV to PDF, Excel, JSON, HTML and TSV, and convert XLSX or JSON back to CSV. You can batch convert too."],
+      ["Does it work offline?", "Yes. Viewing, editing and converting all work without an internet connection."]
+    ],
+    "five": [
+      ["Tamanna K.", "This app is very useful and easy to use for viewing and managing Excel and CSV files. Highly recommended!"],
+      ["Jaan E.", "A user-friendly app that makes it easy to view, read and manage CSV, Excel and XLSX files anytime, anywhere."],
+      ["Aiza K.", "A handy app for easily viewing, reading and managing CSV and Excel files anytime."],
+      ["Renesha R.", "Overall extremely nice app."],
+      ["Wolde", "Super easy to use."],
+      ["Victoria H.", "Easy to manage."],
+      ["Lucy P.", "Very user-friendly."],
+      ["Leona M.", "Really user-friendly."],
+      ["Saina", "Love how it looks."],
+      ["Uplu", "Runs really well."],
+      ["Kllpm", "Excellent features."],
+      ["Julia B.", "It's really good."]
+    ],
+    "cta": "Make Spreadsheets Easy on Your Phone"
+  }
+}
